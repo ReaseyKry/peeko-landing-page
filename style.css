@@ -1,0 +1,479 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+background-color: #f3f0fb;
+    color: #2b2633;            
+    line-height: 1.6;
+        background-image:
+        /* Soft lavender-purple glow slightly upper-right */
+        radial-gradient(
+            circle at 68% 72%,
+            rgba(167, 112, 255, 0.34) 0%,
+            rgba(167, 112, 255, 0) 48%
+        ),
+        /* Warm peach/coral glow lower-center for that soft multi-tone depth */
+        radial-gradient(
+            circle at 6% 62%,
+            rgba(255, 166, 158, 0.28) 0%,
+            rgba(255, 166, 158, 0) 46%
+        ),
+        /* Soft warm cream/gold glow on the left */
+        radial-gradient(
+            circle at 76% 45%,
+            rgba(255, 224, 150, 0.32) 0%,
+            rgba(255, 224, 150, 0) 45%
+        );
+}
+
+header { 
+    background-color: #f3f0fb;
+    padding: 20px 50px;
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* Ensures the header stays on top of other content */
+    border-bottom: 1px solid rgba(226, 220, 238, 0.6);
+}
+ 
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo img {
+    height: 55px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #6b6478;
+    font-weight: bold;
+    transition: color 0.3s ease; /* Smooth transition for hover effect */
+}
+
+nav ul li a:hover {
+    color: #9d6cf4;
+}
+
+.btn-getstarted, .btn-appstore, .btn-googleplay {
+    background-color: #6d28d9;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s; 
+}
+
+.btn-getstarted:hover, .btn-appstore:hover, .btn-googleplay:hover {
+    background-color: #6d28d9;
+    transform: translateY(-2px);
+}
+
+.btn-appstore i, .btn-googleplay i {
+    margin-left: 8px;
+    font-size: 25px;
+    width: 20px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.intro { 
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 60px 20px 140px;
+    min-height: 45vh;
+    width: 100%;
+    margin: 0 auto;
+    background-image: url("img/intro_background.png");
+    background-size: cover;
+    background-position: center bottom; /* Keeps the wavy roads anchored at the bottom */
+    background-repeat: no-repeat;
+    mix-blend-mode: multiply;
+    
+}
+
+.intro h1 {
+    color:#7c3aed;
+    font-size: 125px;
+    font-weight: bold;
+    letter-spacing: -1px;
+    max-width: 480px;
+    margin: 0 auto 15px auto;
+    line-height: 1.1;
+}
+
+.intro h4 {
+    color: #6b6478;
+    font-weight: normal;
+    margin: 0 auto 30px auto;
+    line-height: 1.5;
+}
+
+.features { 
+    padding: 40px;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.feature1, .feature2, .feature3 {
+    background-color: white;
+    border-radius: 24px;
+    padding: 40px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(124, 58, 237, 0.05);
+    border: 1px solid #e2dcee;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.feature1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+    margin: 40px auto;
+    width: 100%;
+}
+
+.feature1 h2 {
+    font-size: 1.6rem;
+    color: #2b2633;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.reviews-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.review-card {
+    background-color: #ebe5fa;
+    border-radius: 16px;
+    padding: 25px 20px;
+    border: 1px solid #dcd6ec;
+    box-shadow: 0 8px 20px rgba(43, 38, 51, 0.05);
+    box-sizing: border-box;
+}
+
+.side-card {
+    width: 250px;
+    opacity: 0.7;
+    transform: scale(0.92);
+    font-size: 0.85rem;
+    text-align: left;
+}
+
+.side-card .review-text {
+    color: #514a60;
+    font-style: italic;
+    margin-bottom: 12px;
+}
+
+.side-card .review-author {
+    color: #8c859b;
+    font-size: 0.8rem;
+}
+
+
+.main-card {
+    position: relative;
+    width: 360px;
+    padding: 30px 25px;
+    transform: scale(1.05);
+    border: 2px solid #7c3aed;
+    box-shadow: 0 15px 35px rgba(124, 58, 237, 0.15);
+    z-index: 2;
+    text-align: center;
+}
+
+.main-card .stars {
+    color: #f4e21d;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.main-card .review-text {
+    color: #2b2633;
+    font-size: 0.95rem;
+    font-style: italic;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.main-card .review-author {
+    color: #6b6478;
+    font-size: 0.85rem;
+}
+
+.quote-badge {
+    position: absolute;
+    bottom: -15px;
+    right: 20px;
+    font-size: 3.5rem;
+    font-weight: 900;
+    line-height: 1;
+    color: #7c3aed;
+    font-family: Georgia, serif;
+}
+
+.feature2 {
+    flex-direction: row-reverse; /* Flips the image to the left and text to the right */
+    justify-content: center;
+    gap: 80px;
+    padding: 40px 90PX 40px 0px;
+}
+
+.feature2 h2{
+    font-size: 28px;
+    color: #2b2633;
+    margin-bottom: 20px;
+    letter-spacing: -0.5px;
+    max-width: 400px;
+}
+
+.feature2 p {
+    color: #6b6478;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    max-width: 500px;
+}
+
+.pop-up {
+    position: relative; /* Allows cards inside to float over the image*/
+    width: 280px;
+    flex-shrink: 0; /* they shrink equally to fit available space */
+}
+
+.pop-up img {
+    width: 450px;
+    height: auto;
+    display: block;
+}
+
+.seating, .parking {
+    position: absolute;
+    background-color: white;
+    border: 1px solid #e2dcee;
+    padding: 8px 12px;
+    width: 150px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(124, 58, 237, 0.15);
+    line-height: 1; 
+}
+
+.seating p, .parking p {
+    font-size: 10px;
+    margin: 4px 0;
+}
+
+.seating b, .parking b{
+    font-size: 12px;
+    margin: 2px 0;
+}
+
+.seating {
+    top: 50%;
+    left: -50px;
+}
+
+.parking {
+    bottom: 15%;
+    right: -150px;
+}
+
+.feature3 {
+    flex-direction: row;
+    padding: 60px 70px;
+}
+
+.feature3 .phone-base{
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+    flex-shrink: 0;
+    display: block;
+    margin-left: 20px;
+    -webkit-mask-image: radial-gradient(ellipse, black 80%, transparent 100%);
+    mask-image: radial-gradient(ellipse, black 80%, transparent 100%);
+}
+
+.feature3-text{
+    max-width: 520px;
+    flex: 1;
+}
+
+.feature3-text h2 {
+    font-size: 28px;
+    color: #2b2633;
+    margin-bottom: 18px;
+    line-height: 1.2;
+}
+
+.feature3 p{
+    color:#6b6478;  
+    margin-bottom: 24px;
+    line-height: 1.5;
+    font-size: 1rem;
+}
+
+.noodle{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.noodle img{
+    width: 84px;
+    height:auto;
+    flex-shrink: 0;
+}
+
+.speech{
+    position: relative;
+    background-color: #7c3aed;
+    color: white;
+    font-weight: 600;
+    padding: 12px 18px;   
+    border-radius: 18px;
+    box-shadow: 0 4px 0 #5b21b6;   
+
+}
+
+.interactions {   
+    display: flex;         
+    flex-wrap: wrap;       
+    gap: 10px;             
+}
+
+.interactions p{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #e0dddd;
+    color: #1f1b29;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 9px 18px;
+    border-radius: 999px;
+    box-shadow: 0 10px 30px rgba(124, 58, 237, 0.05);
+    border: 1px solid #e2dcee;
+}
+
+.interactions i {
+    color: #7c3aed;
+}
+
+
+.FAQ, .download {
+    background-color: white;
+    border-radius: 24px;
+    padding: 40px;
+    margin: 30px auto;
+    max-width: 1120px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(124, 58, 237, 0.05);
+    border: 1px solid #e2dcee;
+}
+
+.FAQ p {
+    background-color: #f3f0fb;
+    padding: 16px 20px;
+    border-radius: 15px;
+    margin: 12px auto;
+    max-width: 850px;
+    color: #2b2633;
+    font-weight: 600;
+    text-align: left;
+    border: 1px solid #e2dcee;
+}
+
+.download {
+    background-color: #7c3aed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.download h2  {
+    color: white;
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin: 0 0 24px 0;
+}
+
+.btn-download {
+    background-color:white;
+    color: #7c3aed;
+    border: none;
+    padding: 18px 44px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 1.7rem;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-download:hover {
+    background-color: white;
+    transform: translateY(-2px);
+}
+
+footer {
+    padding: 40px 20px;
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+footer img {
+    height: 100px;
+    width: auto;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 175px; 
+
+}
+
+.footer-links a{
+    text-decoration: none;
+    color: #8b8a8e;
+    margin: 0;
+    font-size: 12px;
+    cursor: pointer;
+    transition: color 0.2s;
+}
